@@ -1,0 +1,20 @@
+{
+  "tracks": [
+    {
+      "artist": "Depeche Mode",
+      "albumArtist": "Depeche Mode",
+      "album": "Violator",
+      "title": "World in My Eyes",
+      "trackNumber": null,
+      "discNumber": null,
+      "genre": "Alternative",
+      "year": 1990,
+      "composer": null,
+      "comments": null,
+      "duration": 251.34,
+      "bitrate": null,
+      "fileExtension": "mp3",
+      "sourcePath": "/path/to/backup/artifact"
+    }
+  ]
+}

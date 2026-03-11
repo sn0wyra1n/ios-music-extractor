@@ -1,0 +1,40 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+DerivedData/
+*.xcworkspace/
+*.xcuserstate
+*.xcuserdata
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# Local exports or runtime artifacts
+exports/
+out/
+artifacts/
+
+# Environment files
+.env
+.env.*
+
+# Finder metadata
+.AppleDouble
+.LSOverride
+
+dist/
+recovery_backups/
+.vscode/
+.DS_Store

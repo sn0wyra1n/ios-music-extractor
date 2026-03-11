@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/ipod-touch-music-exporter/scanner-payload.schema.json",
+  "title": "iOSMusicExtractorScannerPayload",
+  "type": "object",
+  "required": ["tracks"],
+  "properties": {
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fileExtension", "sourcePath"],
+        "properties": {
+          "artist": { "type": ["string", "null"] },
+          "albumArtist": { "type": ["string", "null"] },
+          "album": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "trackNumber": { "type": ["integer", "null"] },
+          "discNumber": { "type": ["integer", "null"] },
+          "genre": { "type": ["string", "null"] },
+          "year": { "type": ["integer", "null"] },
+          "composer": { "type": ["string", "null"] },
+          "comments": { "type": ["string", "null"] },
+          "duration": { "type": ["number", "null"] },
+          "bitrate": { "type": ["integer", "null"] },
+          "fileExtension": { "type": "string", "minLength": 1 },
+          "sourcePath": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
